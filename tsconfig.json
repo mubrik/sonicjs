@@ -12,7 +12,8 @@
       "@routes": ["./db/routes.ts"],
       "@custom/*": ["./custom/*"],
       "@emails/*": ["./emails/*"],
-
     }
-  }
+  },
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist"],
 }
